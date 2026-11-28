@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" font-family="sans-serif">
+<title>Exemplo de esboço: base de frente e corte "hoje × proposta" de uma junção (suporte de headset v17)</title>
+<style>.th{font-size:14px;font-weight:500;fill:#2c2c2a}.ts{font-size:12px;fill:#5f5e5a}</style>
+<rect width="680" height="390" fill="#ffffff"/>
+<text class="th" x="150" y="28" text-anchor="middle">Base, de frente</text>
+<path d="M150,60 Q296,156 150,252 Q4,156 150,60 Z" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5"/>
+<ellipse cx="93" cy="160" rx="31" ry="42" fill="none" stroke="#D85A30" stroke-width="1.5" stroke-dasharray="5 4"/>
+<ellipse cx="207" cy="160" rx="31" ry="42" fill="none" stroke="#D85A30" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M97,122 Q112,140 112,162 Q110,188 98,200 Q84,186 82,160 Q84,138 97,122 Z" fill="#5DCAA5" stroke="#0F6E56" stroke-width="0.5"/>
+<path d="M203,122 Q188,140 188,162 Q190,188 202,200 Q216,186 218,160 Q216,138 203,122 Z" fill="#5DCAA5" stroke="#0F6E56" stroke-width="0.5"/>
+<circle cx="150" cy="96" r="15" fill="#5DCAA5" stroke="#0F6E56" stroke-width="0.5"/>
+<circle cx="94" cy="161" r="9" fill="#888780"/><circle cx="206" cy="161" r="9" fill="#888780"/><circle cx="150" cy="96" r="7" fill="#888780"/>
+<line x1="40" y1="161" x2="262" y2="161" stroke="#888780" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text class="ts" x="40" y="280">Tracejado laranja: pés de hoje</text>
+<text class="ts" x="40" y="298">Verde escuro: pés novos, estreitos,</text>
+<text class="ts" x="40" y="316">dentro do contorno</text>
+<text class="ts" x="40" y="334">Cinza: onde nasce cada tronco</text>
+<text class="ts" x="40" y="352">Linha fina: onde passa o corte</text>
+<text class="th" x="485" y="28" text-anchor="middle">Corte pelos dois pés</text>
+<text class="ts" x="330" y="62">Hoje: pé recortado</text>
+<path d="M359,150 L359,143 L368,134 L350,112 L363,103 L368,96 L404,96 L413,110 L431,121 L440,126 L485,126 L530,126 L539,121 L557,110 L566,96 L602,96 L607,103 L620,112 L602,134 L611,143 L611,150 Z" fill="#D3D1C7" stroke="#5F5E5A" stroke-width="0.5"/>
+<line x1="330" y1="150" x2="640" y2="150" stroke="#2c2c2a" stroke-width="1.5"/>
+<g fill="none" stroke="#D85A30" stroke-width="1.5"><circle cx="350" cy="112" r="6"/><circle cx="368" cy="134" r="6"/><circle cx="440" cy="126" r="6"/><circle cx="620" cy="112" r="6"/><circle cx="602" cy="134" r="6"/><circle cx="530" cy="126" r="6"/></g>
+<text class="ts" x="330" y="172">Círculos: quinas e degraus de hoje</text>
+<text class="ts" x="330" y="212">Proposta: pé e base numa curva só</text>
+<path d="M359,300 L359,293 Q367,289 368,246 L404,246 Q410,277 458,277 L512,277 Q560,277 566,246 L602,246 Q603,289 611,293 L611,300 Z" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5"/>
+<line x1="330" y1="300" x2="640" y2="300" stroke="#2c2c2a" stroke-width="1.5"/>
+<text class="ts" x="386" y="240" text-anchor="middle">Tronco</text><text class="ts" x="584" y="240" text-anchor="middle">Tronco</text>
+<text class="ts" x="485" y="270" text-anchor="middle">Membrana baixa</text>
+<text class="ts" x="330" y="322">Por fora: borda de 1,5 mm e uma curva</text>
+<text class="ts" x="330" y="340">direto até o tronco</text>
+<text class="ts" x="330" y="358">Por dentro: o tronco desce numa curva</text>
+<text class="ts" x="330" y="376">longa até a membrana, sem anel</text>
+</svg>

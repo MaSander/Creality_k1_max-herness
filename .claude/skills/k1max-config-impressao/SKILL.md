@@ -12,7 +12,8 @@ description: Perfis, regras e receitas de configuração de impressão para a Cr
 - **Bicos:**
   - **0,4**: padrão, perfil de sistema `Creality K1 Max 0.4 nozzle`.
   - **0,2**: perfil de usuário `Creality K1 Max 0.2 nozzle`, importado do pacote da Creality. Herda do 0,4.
-  - 0,6 e 0,8 existem como perfis de sistema, mas não são usados.
+  - **0,6**: perfil de sistema `Creality K1 Max 0.6 nozzle`, com o processo de fábrica `0.30mm Standard @Creality K1 Max 0.6 nozzle`. Usado desde 27/11/2026 com PETG MASTERPRINT (receita em "Peças funcionais"). O filamento **não foi calibrado nesse bico**: entra com os valores do 0,4.
+  - 0,8 existe como perfil de sistema, mas não é usado.
 - **Modelagem:** o Alexandre projeta no Fusion 360 e no SolidCraft; o Marcelo usa o SolidCraft via MCP (skill `modelagem-3d`).
 - **Computadores:** veja "Ambientes por pessoa" no `AGENTS.md` (Windows do Alexandre, Mac do Marcelo).
 
@@ -123,6 +124,22 @@ Notas:
 - **Peça perto do calor da câmara:** PLA amolece a 55–60 °C. Sugira PETG, mas respeite a escolha dele.
 - **Alojamento de porca M3:** 5,5 mm entre faces. A compensação de furo ajuda.
 
+#### Receita aprovada: peça orgânica em PETG com bico 0,6 (suporte de headset v13, 28/11/2026)
+O Marcelo aprovou a impressão: textura muito boa, camadas bem coladas e suporte muito fácil de tirar. O que ele reprovou foi do projeto (braços finos demais, bolso apertado), não do processo.
+- **Base:** `0.30mm Standard @Creality K1 Max 0.6 nozzle`, camada 0,30, linha 0,62, PETG MASTERPRINT sem alteração (220/230 °C, mesa 80 °C), `High Temp Plate`.
+- **Processo:** Arachne; parede externa 80 mm/s; brim `outer_only` de 5 mm encostado.
+- **Suporte:** `tree(auto)` Organic, só a partir da mesa, limite 40°, folga Z 0,3 em cima e embaixo, sem camadas de interface, distância XY 0,6 com `z_overrides_xy`, `independent_support_layer_height` 0. O Organic não gera suporte para regiões pequenas (até ~8 mm² cada), mesmo com `support_on_build_plate_only` desligado.
+- **No bico 0,6 a peça fina é quase toda parede.** Cada parede tem 0,62 mm: com 4 paredes, tudo com menos de ~5 mm sai maciço; com 3, menos de ~3,7 mm; com 2, menos de ~2,5 mm. Baixar o preenchimento quase não muda o peso; o que economiza é o número de paredes. Medido na v16 (40 cm³):
+
+  | Paredes / preenchimento / fundo | Tempo | Filamento | Situação |
+  |---|---|---|---|
+  | 4 / 40% gyroid / 5 | 2 h 37 min | 45,6 g | receita da v13, impressa e aprovada |
+  | 3 / 20% gyroid / 3 | 2 h 14 min | 39,7 g | só fatiada |
+  | 2 / 25% gyroid / 3 | 1 h 51 min | 35,9 g | só fatiada |
+
+  As duas variantes econômicas **não foram impressas**: a resistência delas é suposição.
+- **Projeto-base:** não havia base de PETG nem de bico 0,6. A que foi usada saiu pela linha de comando do Creality Print 7.2.2 (veja `projetos-base/README.md`, que desaconselha esse caminho). Funcionou no fatiamento por script, mas o G-code sai sem miniatura, e ao abrir o `.3mf` na janela do programa o Marcelo viu 4 paredes e nenhum preenchimento num projeto gravado com 3 paredes e 20%. A causa não foi apurada. Até haver uma base salva pelo programa, confira Wall loops e Sparse infill density na tela antes de fatiar por lá.
+
 ### Peças que levam muito esforço (garras de morsa, ferramentas)
 - **Exemplo:** garras macias de 50 mm para prender as bengalas (tubos da suspensão KYB) na morsa, em PETG.
 - **Orientação:** o aperto deve ficar **no plano das camadas**, nunca empurrando para separá-las. O canal do tubo fica na vertical, e a força da morsa atravessa cada camada. Assim não precisa de suporte.
@@ -137,6 +154,7 @@ Notas:
 ### Peças de encaixe e furos
 - Furos verticais saem menores no PLA. Use `xy_hole_compensation` de 0,05 a 0,1.
 - Tolerância de furo: ele já usou um perfil "0.20mm PLA FLEXY 0.07 tolerancia furo".
+- **Bico 0,6 em PETG** (suporte de headset v13): bolso retangular com 0,25 mm de folga por lado ficou **apertado**; a versão seguinte foi projetada com 0,40 mm (ainda não impressa). Furo redondo de 3,7 mm para o plugue P2 de 3,5 mm serviu.
 
 ## Orientação
 - Teste orientações com `analisar_malha.py` (skill `creality-print-3mf`), comparando a área de contato e a área em balanço de cada uma.

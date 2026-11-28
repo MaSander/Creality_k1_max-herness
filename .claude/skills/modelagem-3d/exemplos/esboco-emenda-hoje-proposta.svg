@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="sans-serif">
+<title>Exemplo de esboço: emenda de uma articulação com um tubo, "hoje × proposta" (suporte de headset v17)</title>
+<style>.th{font-size:14px;font-weight:500;fill:#2c2c2a}.ts{font-size:12px;fill:#5f5e5a}.l{stroke:#888780;stroke-width:0.5;stroke-dasharray:3 3}</style>
+<rect width="680" height="330" fill="#ffffff"/>
+<text class="th" x="150" y="28" text-anchor="middle">Hoje</text>
+<text class="th" x="495" y="28" text-anchor="middle">Proposta</text>
+<path d="M67,79 L156,147 L161,150 L241,139 L247,179 L167,190 Q150,188 140,167 L53,98 Z" fill="#D3D1C7" stroke="#5F5E5A" stroke-width="0.5"/>
+<line x1="175" y1="168" x2="245" y2="159" stroke="#5F5E5A" stroke-width="5"/>
+<g fill="none" stroke="#D85A30" stroke-width="1.5"><circle cx="158" cy="148" r="8"/><circle cx="150" cy="184" r="8"/></g>
+<line class="l" x1="162" y1="140" x2="190" y2="92"/>
+<text class="ts" x="150" y="84">Cotovelo: ~50° em 6 mm</text>
+<line class="l" x1="150" y1="193" x2="130" y2="226"/>
+<text class="ts" x="40" y="240">Colar: engrossa de 5,6 para</text>
+<text class="ts" x="40" y="256">10 mm em cima da curva</text>
+<text class="ts" x="180" y="214">Tubo: cilindro reto</text>
+<path d="M397,79 L452,124 Q492,156 540,148 L600,139 L605,179 L545,188 Q478,196 440,150 L383,98 Z" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5"/>
+<line x1="533" y1="168" x2="603" y2="159" stroke="#0F6E56" stroke-width="5"/>
+<line class="l" x1="490" y1="150" x2="520" y2="92"/>
+<text class="ts" x="470" y="84">Curva longa, com filete por dentro</text>
+<line class="l" x1="470" y1="182" x2="440" y2="226"/>
+<text class="ts" x="370" y="240">Engrossa aos poucos, ao longo</text>
+<text class="ts" x="370" y="256">de ~25 mm, em forma de gota</text>
+<text class="ts" x="530" y="214">Furo reto, igual</text>
+<text class="ts" x="40" y="296">Boca do furo a ~61 mm da parede</text>
+<text class="ts" x="370" y="296">Boca do furo a ~68 mm da parede</text>
+<text class="ts" x="40" y="316">Cinza = hoje · verde = proposta · círculos = onde está o problema</text>
+</svg>

@@ -23,10 +23,11 @@ Na dúvida entre A e B, pergunte. Se o MCP não estiver disponível, diga isso a
    - se der, uma foto com escala ou um desenho cotado.
 2. **Orientação de impressão decidida antes de desenhar.** Modele com Z para cima nessa orientação, para o STL já sair como vai para a mesa.
 3. **Pasta da peça:** `pecas/<nome-da-peca>/`, em branch `peca/<nome>` (veja `.claude/rules/fluxo-git.md` e `pecas/README.md`). Arquivos com o nome `<peca>_v<N>`.
-4. **Modelar** (jeito A, B ou C, abaixo).
-5. **Prévia e aprovação:** mostre as vistas e **espere a aprovação** antes de exportar a versão final.
-6. **Conferir a malha exportada** e **gravar a ficha** (seção "Conferência e ficha da peça").
-7. **Registrar** no `README.md` da peça: origem, o que foi decidido e, depois da impressão, o resultado e as lições.
+4. **Esboço aprovado antes de modelar**, sempre que o pedido mexe na forma: vistas 2D, corte nas junções e "hoje × proposta" quando é correção. O padrão completo está em `modelagem-assistida.md` (leia antes de propor ou alterar uma forma).
+5. **Modelar** (jeito A, B ou C, abaixo), em versão nova, sem mexer na anterior.
+6. **Prévia e aprovação:** mostre as vistas e um close do que mudou, diga os defeitos que você mesmo vê e **espere a aprovação** antes de exportar a versão final.
+7. **Conferir a malha exportada** e **gravar a ficha** (seção "Conferência e ficha da peça").
+8. **Registrar** no `README.md` da peça: origem, o que foi decidido e, depois da impressão, o resultado e as lições.
 
 ## A. SolidCraft pelo MCP
 CAD paramétrico, gratuito e de código aberto. O MCP roda **local**, sem conta nem chave. Documentação: https://docs.solidcraft.io/guide/mcp.html (lida em 22/11/2026).
@@ -63,6 +64,7 @@ CAD paramétrico, gratuito e de código aberto. O MCP roda **local**, sem conta 
   - união suave de alcance largo cria películas dentro dos vazios e anéis nas emendas: use união de alcance curto nessas regiões;
   - vazio só a partir de 1,6 mm de largura; abaixo disso ele fecha ou vira fresta que o fatiador ignora;
   - limite de balanço aplicado **por membro**, na hora de gerar, e não só medido no fim.
+- **Gere uma versão por vez**, primeiro em rascunho de malha grossa e só depois na resolução final; quatro gerações em paralelo travaram o Mac de 16 GB. Detalhes e as lições de forma (ramos, pés, emendas) em `modelagem-assistida.md`.
 
 ## C. Chat do SolidCraft (a pessoa modela no app)
 O painel de chat do SolidCraft conversa com o Claude Code da própria pessoa, mas numa **pasta vazia e sem acesso a arquivos**: ele não lê este repositório, nem o `AGENTS.md`, nem as skills (documentação: https://docs.solidcraft.io/guide/agent-chat.html, lida em 22/11/2026). O que ele aceita é um texto fixo de instruções.
@@ -138,6 +140,8 @@ Valores de partida. Para encaixe crítico, **ofereça imprimir um corpo de prova
 
 ## O que não fazer
 - Não "consertar" malha com repair automático. Se o export sair aberto, corrija no CAD ou no script.
+- Não modelar uma mudança de forma sem esboço aprovado (`modelagem-assistida.md`).
 - Não exportar a versão final sem aprovação da prévia.
+- Não rodar gerações pesadas em paralelo.
 - Não afirmar que uma medida "vai encaixar" sem ter a medida real da peça par.
 - Não gravar a ficha de uma malha reprovada (o script recusa).

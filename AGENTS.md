@@ -13,6 +13,7 @@ Este repositório guarda o agente e as skills que ajudam o **Alexandre** e o **M
 | `.claude/agents/configurador-impressao-k1max.md` | Subagente principal: fluxo de trabalho, regras invioláveis e checklist de entrega |
 | `.claude/skills/k1max-config-impressao/SKILL.md` | Equipamento, perfis de filamento calibrados e receitas por tipo de peça |
 | `.claude/skills/modelagem-3d/SKILL.md` | Projetar uma peça do zero: SolidCraft via MCP, script com `manifold3d` ou chat do SolidCraft; regras de projeto para a K1 Max, prévia, exportação e ficha da peça |
+| `.claude/skills/modelagem-3d/modelagem-assistida.md` | Padrão de **modelagem assistida por esboços**: esboço 2D aprovado antes de modelar, rascunho antes da versão final, uma geração por vez, e as lições de forma orgânica. Exemplos de esboço em `exemplos/` |
 | `.claude/skills/modelagem-3d/regras-projeto-k1max.md` | Regras de projeto para colar nas "Custom instructions" do chat do SolidCraft (até 4000 caracteres) |
 | `.mcp.json` | Registro dos servidores MCP do SolidCraft (`solidcraft` sem janela e `solidcraft-live` no app aberto), igual nos dois sistemas |
 | `.claude/skills/creality-print-3mf/SKILL.md` | Estrutura do `.3mf`, chaves de configuração, como gerar/revisar/alterar projetos por script e onde fica cada opção no Creality Print aberto |
@@ -42,6 +43,7 @@ Este repositório guarda o agente e as skills que ajudam o **Alexandre** e o **M
 
 ## Quando usar o quê
 - **Projetar uma peça nova** (a partir de medidas, desenho ou foto) → skill `modelagem-3d` para modelar e gravar a ficha da peça; depois o agente `configurador-impressao-k1max` prepara a impressão a partir da ficha.
+  - **Mudança de forma só depois de esboço aprovado** (`modelagem-assistida.md`): mostre o esboço, avise o que não sai como pedido e espere o "pode modelar".
 - **Peça modelada no chat do SolidCraft** → skill `modelagem-3d`, jeito C: confira a malha exportada e grave a ficha.
 - **Calibrar filamento: só quando pedirem** (`/calibrar-filamento-novo` ou pedido direto). As skills `calibrar-filamento-novo` e `k1max-calibracao` não se acionam sozinhas: ao receber o pedido, leia o `SKILL.md` de `calibrar-filamento-novo` e conduza **na conversa principal**, sem delegar (é um vai e vem de testes impressos que um subagente não consegue esperar).
   - **Trocar de carretel da mesma marca e modelo não é calibração**: usa o perfil que já existe. Não sugira calibrar.
