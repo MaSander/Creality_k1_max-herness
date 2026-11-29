@@ -1,17 +1,18 @@
 # Suporte de parede para headset (Logitech PRO X 2)
 
 - **Origem:** projeto nosso (Marcelo), gerado por código no estilo generative design (membros ramificados, como ossos e tendões). Fixação na parede com fita VHB.
+- **Malhas (STL e .3mf):** ficam no Google Drive pessoal do Marcelo, não no GitHub. No repositório ficam só as prévias, o código que gera cada versão e este registro. Link da pasta no Drive: _a adicionar depois do upload_.
 - **Status:** v17 impressa em 28/11/2026 em PETG MASTERPRINT, bico 0,6, e aprovada com ressalvas (veja "Impressões"). Fechada como está.
 
 ## Arquivos
 | Arquivo | O que é |
 |---|---|
-| `suporte_headset_v17.stl` | **Versão atual.** Base única em amêndoa de pé, com os pés como parte dela; berço oval (raio 57, para o arco do fone de 110 × 40 mm por dentro) solto da parede; articulações ramificadas por sorteio; mic num galho com o furo do P2 (Ø 3,7) no centro e escora por baixo. A ponta de trás do berço fica em balanço: imprimir com suporte |
+| `suporte_headset_v17.stl` (no Drive) | **Versão atual.** Base única em amêndoa de pé, com os pés como parte dela; berço oval (raio 57, para o arco do fone de 110 × 40 mm por dentro) solto da parede; articulações ramificadas por sorteio; mic num galho com o furo do P2 (Ø 3,7) no centro e escora por baixo. A ponta de trás do berço fica em balanço: imprimir com suporte |
 | `gerar_suporte_v17.py` | Gera a v17 (`manifold3d`, level set). Uso: `uv run pecas/suporte-headset-parede/gerar_suporte_v17.py` (`--passo 1.0` para um rascunho leve) |
 | `gerar_suporte_v13.py` a `gerar_suporte_v16.py` | Geradores das versões anteriores (STL de cada uma em `local/`) |
 | `gerar_suporte.py` | Gerador da v12 (placa de parede inteira). Uso: `--versao <n>` |
 | `previa.py` | Renderiza as prévias PNG (4 vistas e balanço) |
-| `local/` (fora do git) | v1 a v16 e o projeto `suporte_headset_v6.3mf`, com backup no Drive pessoal do Marcelo |
+| `local/` (fora do git) | Cópia local das malhas v1 a v17 e do projeto `suporte_headset_v6.3mf`, até subirem para o Drive. Para recriar uma versão sem o Drive, rode o gerador dela |
 | `previa_v*.png`, `opcoes_berco_v10.png` | Prévias de cada versão; as da v17 têm closes da base, do mic e da borda do berço |
 
 ## Configuração da última impressão (v17)
