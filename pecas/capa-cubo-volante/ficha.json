@@ -1,0 +1,30 @@
+{
+  "peca": "capa-cubo-volante",
+  "versao": "1",
+  "data": "2026-12-14",
+  "arquivo": "capa_cubo_volante_v1.stl",
+  "fonte": "gerar_capa.py",
+  "rota": "script",
+  "uso": "capa do cubo do volante, parafusada no cubo por 6 parafusos; peça robusta",
+  "material": "PETG",
+  "bico": "0.6",
+  "orientacao": "como exportada: teto (face com furos) na mesa, base aberta Ø85 para cima",
+  "medidas_criticas": [
+    "6 furos Ø7 (modelo 7,2) em círculo de 53 mm",
+    "furo central Ø40 (modelo 40,2)",
+    "base Ø85 x altura 85"
+  ],
+  "medido": {
+    "dimensoes_mm": [
+      85.0,
+      85.0,
+      85.0
+    ],
+    "volume_cm3": 65.097,
+    "fechada": true,
+    "corpos": 1,
+    "area_contato_mm2": 1547.0,
+    "angulo_suporte": 45.0,
+    "area_balanco_mm2": 275.0
+  }
+}
